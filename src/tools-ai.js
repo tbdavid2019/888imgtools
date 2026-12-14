@@ -2,7 +2,7 @@ import { el, canvasOf, baseName, dropZone, resultCard } from './util.js';
 import { BG_MODELS, removeBackground, upscale2x } from './ai.js';
 
 function shell(main, title, desc) {
-  main.append(el('h1', null, title), el('div', 'desc', desc));
+  main.append(el('h2', null, title), el('div', 'desc', desc));
   const controls = el('div', 'controls'); const results = el('div', 'results'); const status = el('div', 'status');
   return { controls, results, status, mount() { main.append(controls, status, results); } };
 }

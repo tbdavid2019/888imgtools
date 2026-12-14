@@ -2,7 +2,7 @@ import { el, loadImage, canvasOf, toBlob, download, baseName, dropZone, resultCa
 import { GIFEncoder, quantize, applyPalette } from 'gifenc';
 
 function shell(main, title, desc) {
-  main.append(el('h1', null, title), el('div', 'desc', desc));
+  main.append(el('h2', null, title), el('div', 'desc', desc));
   const controls = el('div', 'controls'); const results = el('div', 'results'); const status = el('div', 'status');
   return { controls, results, status, mount() { main.append(controls, status, results); } };
 }

@@ -2,7 +2,7 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans TC","PingFang TC",sans-serif;background:var(--bg);color:var(--text)}
 header{padding:18px 24px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
-.brand{font-size:22px;font-weight:700}
+.brand{font-size:22px;font-weight:700;margin:0}
 .tagline{color:var(--muted);font-size:13px}
 .layout{display:flex;min-height:calc(100vh - 130px)}
 nav{width:210px;flex:none;border-right:1px solid var(--border);padding:14px 10px;display:flex;flex-direction:column;gap:2px}
@@ -11,7 +11,7 @@ nav button:hover{background:var(--panel2)}
 nav button.active{background:var(--accent2);color:#fff}
 nav .group{color:var(--muted);font-size:11px;letter-spacing:.1em;padding:12px 12px 4px}
 main{flex:1;padding:24px;max-width:980px}
-h1{font-size:20px;margin:0 0 6px}
+h2{font-size:20px;margin:0 0 6px}
 .desc{color:var(--muted);font-size:13px;margin-bottom:18px;line-height:1.6}
 .drop{display:block;border:2px dashed var(--border);border-radius:12px;padding:34px;text-align:center;color:var(--muted);cursor:pointer;background:var(--panel)}
 .drop.over{border-color:var(--accent);color:var(--text)}
