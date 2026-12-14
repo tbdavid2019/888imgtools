@@ -1,2 +1,4 @@
 import { defineConfig } from 'vite';
-export default defineConfig({ build: { target: 'es2022' } });
+// base './' so the same build works on GitHub Pages project subpath
+// (tbdavid2019.github.io/888imgtools/) and on Cloudflare Pages root.
+export default defineConfig({ base: './', build: { target: 'es2022' } });
